@@ -1,0 +1,140 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face,serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+@media screen and (max-width: 480px){
+    header img{
+      width: 100%;
+    }
+    .size1{
+        width: 100%;
+    }
+    .size2{
+        display: none;
+    }
+    .size3{
+        display: none;
+    }
+    h1{
+        background-color:rgb(255, 225, 186);
+        text-align: center;
+    }
+    p{
+        text-align: left;
+        margin: 15px auto;
+        padding: 5px 5px;
+    }
+}
+@media screen and (min-width: 481px) and (max-width: 960px){
+    header img{
+      width: 75%;
+    }
+    header{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #sheet div{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .size1{
+        width: 100%;
+    }
+    .size2{
+        width: 100%;
+    }
+    .size3{
+        width: 100%;
+    }
+    h1{
+        background-color:rgb(255, 255, 255);
+        text-align: left;
+        font-size: larger;
+    }
+    p{
+        text-align: center;
+        margin: 25px 15px auto 10px;
+        padding: 5px 5px;
+    }
+}
+@media screen and (min-width: 961px){
+    header img{
+      width: 75%;
+    }
+    header{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+
+    }
+
+    #sheet{
+        background-color:#852526;
+        color: white;
+    }
+
+    #sheet h1{
+        background-color:#852526;
+        color: white;
+    }
+
+    #sheet div{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .size1{
+        width: 100%;
+    }
+    .size2{
+        width: 100%;
+    }
+    .size3{
+        width: 100%;
+    }
+    h1{
+        background-color:rgb(255, 255, 255);
+        text-align: left;
+        font-size: larger;
+    }
+
+    div{
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+    }
+
+    p{
+        text-align: center;
+        margin: 25px 15px auto 10px;
+        padding: 5px 5px;
+    }
+}
